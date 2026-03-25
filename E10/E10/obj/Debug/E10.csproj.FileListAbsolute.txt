@@ -1,0 +1,7 @@
+C:\Users\daniel.feria\source\repos\E10\E10\obj\Debug\E10.csproj.AssemblyReference.cache
+C:\Users\daniel.feria\source\repos\E10\E10\obj\Debug\E10.csproj.CoreCompileInputs.cache
+C:\Users\daniel.feria\source\repos\E10\E10\bin\Debug\E10.exe.config
+C:\Users\daniel.feria\source\repos\E10\E10\bin\Debug\E10.exe
+C:\Users\daniel.feria\source\repos\E10\E10\bin\Debug\E10.pdb
+C:\Users\daniel.feria\source\repos\E10\E10\obj\Debug\E10.exe
+C:\Users\daniel.feria\source\repos\E10\E10\obj\Debug\E10.pdb
